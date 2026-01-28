@@ -1,0 +1,161 @@
+@font-face{
+  src: url(Tomorrow-Regular.ttf);
+  font-family: Tomorrow;
+}
+
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+}
+
+.App-header {
+  background-color: #F7DE19;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  font-family: Tomorrow ;
+  color: black;
+  
+}
+
+.App-link {
+  color: #09d3ac;
+}
+
+.username{
+  text-align: center;
+  width:400px;
+  height:50px;
+  font-size:20px;
+  font-family: Tomorrow;
+  
+}
+
+.loginbutton{
+  outline:none;
+  color:white;
+  background-color: black;
+  font-family: Tomorrow;
+  border-radius:8px;
+  padding: 15px 32px;
+  font-size:20px;
+  transition-duration: 0.4s;
+  border: 2px solid white;
+  border-style: double;
+}
+
+.loginbutton:hover{
+  border: 2px solid black;
+  background-color:white;
+  color:black;
+}
+
+.loginbutton:active{
+  transform: translateY(4px);
+}
+
+.gamebutton{
+  font-family: Tomorrow;
+  background-color: white;
+  color: black;
+  padding: 15px 15px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: none;
+  border-style:none;
+  
+}
+
+.gamebutton:hover{
+  background-color: black;
+  color: white;
+}
+
+.buttonimg{
+  width: 50px;
+  height: auto;
+  padding: 0px;
+}
+
+.Error-Message {
+  color: red;
+}
+
+.user-move, .emotes-wrapper {
+  display: block;
+  outline: none;
+  min-width: 15em;
+  min-height: 5em;
+}
+
+.emotes-wrapper {
+  overflow-y: auto;
+  text-align: left;
+}
+
+.emote-log {
+  max-height: 5em;
+}
+
+.user-stats {
+  text-align: center;
+}
+
+.Highscore-wrapper{
+  overflow-y:auto;
+  width: calc(13.65em + 2vmin);
+  text-align: center;
+}
+
+.Highscore{
+  max-height: 10em;
+}
+
+.rematchbutton{
+  font-family: Tomorrow;
+  background-color: black;
+  color: white;
+  padding: 10px 10px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: none;
+  border-style:none;
+}
+
+.rematchbutton:hover{
+  background-color:white;
+  color:black;
+}
+
+.emotebutton{
+  outline:none;
+  color:white;
+  background-color: black;
+  font-family: Tomorrow;
+  padding: 15px 32px;
+  font-size:15px;
+  transition-duration: 0.4s;
+  border-radius: none;
+  border-style:none;
+}
+
+.emotebutton:hover{
+  color:black;
+  background-color: white;
+}
+
+.emotebutton:active{
+  transform: translateY(-4px);
+}
